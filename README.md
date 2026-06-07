@@ -60,7 +60,7 @@ Date,Description,Amount
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/personal-finance-expense-analyzer.git
+git clone https://github.com/sid7shetty/personal-finance-expense-analyzer.git
 ```
 
 Move into the project directory:
